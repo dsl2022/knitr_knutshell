@@ -1,3 +1,5 @@
 _site
 notes.txt
 Gemfile
+config.bat
+node_modules
